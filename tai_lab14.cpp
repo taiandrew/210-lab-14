@@ -9,16 +9,8 @@
 
 using namespace std;
 
-// Struct for a single color; stores RGB vals
-struct Color
-{
-    int r;
-    int g;
-    int b;
-};
-
-// Fn prototypes
-Color createColor();
+// Include Color class
+#include "color.h"
 
 // -------
 // Main
