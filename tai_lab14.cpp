@@ -33,7 +33,7 @@ int main()
     cout << setw(9) << "--------" << setw(5) << "----" << setw(5) << "----" << setw(5) << "----" << endl;
     for (int i = 0; i < colors.size(); i++)
     {
-        cout << setw(9) << i + 1 << setw(5) << colors[i].r << setw(5) << colors[i].g << setw(5) << colors[i].b << endl;
+        colors[i].print();
     }
 
 }
@@ -44,14 +44,14 @@ int main()
 Color createColor()
 {
     /*
-    Create a color via random RGB vals
+    Create a Color via random RGB vals
     args: none
     returns: Color
     */
 
     Color c;
-    c.r = rand() % 256;
-    c.g = rand() % 256;
-    c.b = rand() % 256;
+    c.setR(rand() % 256);
+    c.setG(rand() % 256);
+    c.setB(rand() % 256);
     return c;
 }

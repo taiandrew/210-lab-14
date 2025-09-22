@@ -9,6 +9,7 @@ class Color {
         int r;
         int g;
         int b;
+        
     public:
         // Setters
         void setR(int r) { this->r = r; }
