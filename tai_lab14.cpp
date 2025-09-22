@@ -12,6 +12,9 @@ using namespace std;
 // Include Color class
 #include "color.h"
 
+// Function prototypes
+Color createColor();
+
 // -------
 // Main
 // -------
@@ -33,6 +36,7 @@ int main()
     cout << setw(9) << "--------" << setw(5) << "----" << setw(5) << "----" << setw(5) << "----" << endl;
     for (int i = 0; i < colors.size(); i++)
     {
+        cout << setw(9) << i + 1;
         colors[i].print();
     }
 
