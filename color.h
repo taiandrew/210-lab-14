@@ -2,6 +2,9 @@
 #include <iostream>
 #include <iomanip>
 
+#ifndef COLOR_H
+#define COLOR_H
+
 using namespace std;
 
 class Color {
@@ -9,7 +12,7 @@ class Color {
         int r;
         int g;
         int b;
-        
+
     public:
         // Setters
         void setR(int r) { this->r = r; }
@@ -26,3 +29,5 @@ class Color {
             cout << setw(5) << r << setw(5) << g << setw(5) << b << endl;
         }
 };
+
+#endif
