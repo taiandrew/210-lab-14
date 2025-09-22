@@ -7,10 +7,13 @@
 #include <iomanip>
 #include <vector>
 
+#include "color.h"
+
 using namespace std;
 
-// Include Color class
-#include "color.h"
+
+// Constants
+const int SIZE = 10;
 
 // Function prototypes
 Color createColor();
@@ -20,12 +23,11 @@ Color createColor();
 // -------
 int main()
 {
-    // Randomly choose 25-50 colors to generate and store
+    // Generate and store SIZE colors
     srand(time(0));
-    int nColors = rand() % 26 + 25;
     vector<Color> colors;
 
-    for (int i = 0; i < nColors; i++)
+    for (int i = 0; i < SIZE; i++)
     {
         Color c = createColor();
         colors.push_back(c);

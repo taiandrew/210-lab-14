@@ -1,3 +1,5 @@
+// Color class definition
+// Stores RGB values
 
 #include <iostream>
 #include <iomanip>
